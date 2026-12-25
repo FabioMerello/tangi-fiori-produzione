@@ -1,0 +1,16 @@
+{
+  "name": "Tangi Fiori",
+  "short_name": "Tangi Fiori",
+  "lang": "it",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#526450",
+  "icons": [
+    {
+      "src": "favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
